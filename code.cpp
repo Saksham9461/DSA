@@ -67,3 +67,41 @@
 //     cout << sumofDigit(123);
 //     return 0;
 // }
+
+
+// // 13/6/26
+// #include <iostream>
+// using namespace std;
+// int decToBin(int n)
+// {
+//     int ans = 0;
+//     int pow = 1;
+//     while (n > 0)
+//     {
+//         int rem = n % 2;
+//         n /= 2;
+//         ans += (rem * pow);
+//         pow *= 10;
+//     }
+//     return ans;
+// }
+// int binToDec(int n)
+// {
+//     int ans = 0;
+//     int pow = 1;
+//     while (n > 0)
+//     {
+//         int rem = n % 10;
+//         n /= 10;
+//         ans += (rem * pow);
+//         pow *= 2;
+//     }
+//     return ans;
+// }
+// int main()
+// {
+//     int n = 25;
+//     cout << decToBin(n) << endl;
+//     cout << binToDec(110010) << endl;
+//     return 0;
+// }
