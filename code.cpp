@@ -70,38 +70,67 @@
 
 
 // // 13/6/26
-// #include <iostream>
+// #include<iostream>
 // using namespace std;
-// int decToBin(int n)
-// {
-//     int ans = 0;
-//     int pow = 1;
-//     while (n > 0)
-//     {
-//         int rem = n % 2;
-//         n /= 2;
-//         ans += (rem * pow);
-//         pow *= 10;
+// int decToBin(int n){
+//     int ans=0;
+//     int pow=1;
+//     while(n>0){
+//         int rem = n%2;
+//         n/=2;
+//         ans+=(rem*pow);
+//         pow*=10;
 //     }
 //     return ans;
 // }
-// int binToDec(int n)
-// {
-//     int ans = 0;
-//     int pow = 1;
-//     while (n > 0)
-//     {
-//         int rem = n % 10;
-//         n /= 10;
-//         ans += (rem * pow);
-//         pow *= 2;
+// int binToDec(int n){
+//     int ans=0;
+//     int pow=1;
+//     while(n>0){
+//         int rem = n%10;
+//         n/=10;
+//         ans+=(rem*pow);
+//         pow*=2;
 //     }
 //     return ans;
 // }
-// int main()
-// {
-//     int n = 25;
-//     cout << decToBin(n) << endl;
-//     cout << binToDec(110010) << endl;
+// int main(){
+//     int n=25;
+//     cout<<decToBin(n)<<endl;
+//     cout<<binToDec(110010)<<endl;
 //     return 0;
 // }
+
+// 16/6/26
+#include<iostream>
+using namespace std;
+bool findPowOf2(int n){
+    int pow=1;
+    int ans=0;
+    while(n>1){
+        int rem=n%2;
+        ans+=(rem*pow);
+        n/=2;
+        pow*=10;
+    }
+    if(ans==0){
+        return true;
+    }else{
+        return false;
+    }
+}
+int reverseDigit(int n){
+    int ans = 0;
+    while (n>0){
+        int rem = n % 10;
+        ans = (ans*10) + rem;
+        n/= 10;
+    }
+    return ans;
+}
+int main(){
+    // cout<<findPowOf2(32)<<endl;
+    // cout<<findPowOf2(34)<<endl;
+    // cout<<reverseDigit(123)<<endl;
+    return 0;
+}
